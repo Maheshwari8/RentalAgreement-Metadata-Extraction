@@ -62,7 +62,7 @@ RentalAgreement-Metadata-Extraction/
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/RentalAgreement-Metadata-Extraction.git
+git clone https://github.com/Maheshwari8/RentalAgreement-Metadata-Extraction.git
 ```
 
 Install the required packages
